@@ -7623,7 +7623,7 @@
             "RENUKA",
             "TRIVENI"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 3.47
         },
         {
           "themeId": "data-centers-ai-cloud",
@@ -7641,7 +7641,7 @@
             "ESDS",
             "NETWEB"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 1.81
         },
         {
           "themeId": "railways",
@@ -7662,7 +7662,7 @@
             "TEXRAIL",
             "TITAGARH"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.99
         },
         {
           "themeId": "it-largecap",
@@ -7681,7 +7681,7 @@
             "TECHM",
             "WIPRO"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 4.14
         },
         {
           "themeId": "heavy-engineering",
@@ -7703,7 +7703,7 @@
             "SIEMENS",
             "THERMAX"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.31
         },
         {
           "themeId": "retail-apparel",
@@ -7722,7 +7722,7 @@
             "PAGEIND",
             "TRENT"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.6
         },
         {
           "themeId": "fintech-payments-insurtech",
@@ -7741,7 +7741,7 @@
             "PINELABS",
             "POLICYBZR"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.79
         },
         {
           "themeId": "pharma-api-cdmo",
@@ -7760,7 +7760,7 @@
             "SUVENPHAR",
             "SYNGENE"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 1.41
         },
         {
           "themeId": "brokers-depositories",
@@ -7782,7 +7782,7 @@
             "MCX",
             "MOTILALOFS"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.4
         },
         {
           "themeId": "quick-commerce-consumer-tech",
@@ -7800,7 +7800,7 @@
             "SWIGGY",
             "URBANCO"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.3
         },
         {
           "themeId": "jewellery-luxury-watches",
@@ -7820,7 +7820,7 @@
             "THANGAMAYL",
             "TITAN"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.66
         },
         {
           "themeId": "shipping-dredging",
@@ -7838,7 +7838,7 @@
             "SCI",
             "SEAMECLTD"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.23
         },
         {
           "themeId": "retail-qsr",
@@ -7856,7 +7856,7 @@
             "SAPPHIRE",
             "WESTLIFE"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.65
         },
         {
           "themeId": "solar-renewable",
@@ -7875,7 +7875,7 @@
             "SWSOLAR",
             "WAAREEENER"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.58
         },
         {
           "themeId": "cables-wires",
@@ -7896,7 +7896,7 @@
             "RRKABEL",
             "SUPREMEIND"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.12
         },
         {
           "themeId": "water-recycling-circular",
@@ -7915,7 +7915,7 @@
             "IONEXCHANG",
             "WABAG"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.45
         },
         {
           "themeId": "non-ferrous-metals",
@@ -7934,7 +7934,7 @@
             "NATIONALUM",
             "VEDL"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.13
         },
         {
           "themeId": "auto-components",
@@ -7957,7 +7957,7 @@
             "SUPRAJIT",
             "UNOMINDA"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.89
         },
         {
           "themeId": "agro-chemicals",
@@ -7977,7 +7977,7 @@
             "SUMICHEM",
             "UPL"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.08
         },
         {
           "themeId": "packaging-materials",
@@ -7997,7 +7997,7 @@
             "TCPLPACK",
             "UFLEX"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.56
         },
         {
           "themeId": "fmcg-personal-care",
@@ -8018,7 +8018,7 @@
             "JYOTHYLAB",
             "MARICO"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.65
         },
         {
           "themeId": "mining-coal",
@@ -8037,7 +8037,7 @@
             "NMDC",
             "SANDUMA"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.85
         },
         {
           "themeId": "insurance-life-general",
@@ -8057,7 +8057,7 @@
             "SBILIFE",
             "STARHEALTH"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.55
         },
         {
           "themeId": "chemicals-speciality",
@@ -8079,7 +8079,7 @@
             "TATACHEM",
             "VINATIORGA"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 3.67
         },
         {
           "themeId": "fertilisers",
@@ -8100,7 +8100,7 @@
             "PARADEEP",
             "RCF"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.21
         },
         {
           "themeId": "tyres-rubber-carbon",
@@ -8119,7 +8119,7 @@
             "MRF",
             "PCBL"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.06
         },
         {
           "themeId": "dairy-value-added-food",
@@ -8137,7 +8137,7 @@
             "MILKYMIST",
             "PARAGMILK"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.87
         },
         {
           "themeId": "alcoholic-beverages-breweries",
@@ -8157,7 +8157,7 @@
             "UBL",
             "UNITDSPR"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.43
         },
         {
           "themeId": "diagnostics",
@@ -8175,7 +8175,7 @@
             "THYROCARE",
             "VIJAYA"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 1.89
         },
         {
           "themeId": "ceramics-sanitaryware",
@@ -8194,7 +8194,7 @@
             "KAJARIACER",
             "SOMANYCERA"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -2
         },
         {
           "themeId": "hospitals",
@@ -8219,7 +8219,7 @@
             "KOVAI",
             "MANIPALHOS"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.92
         },
         {
           "themeId": "private-banks",
@@ -8241,7 +8241,7 @@
             "KOTAKBANK",
             "RBLBANK"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.99
         },
         {
           "themeId": "gold-loan",
@@ -8259,7 +8259,7 @@
             "MUTHOOTCAP",
             "MUTHOOTFIN"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -0.6
         },
         {
           "themeId": "psu-banks",
@@ -8280,7 +8280,7 @@
             "SBIN",
             "UNIONBANK"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.75
         },
         {
           "themeId": "cement-products",
@@ -8301,7 +8301,7 @@
             "SHREECEM",
             "ULTRACEMCO"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -3.88
         },
         {
           "themeId": "ac-cooling-hvac",
@@ -8321,7 +8321,7 @@
             "VOLTAS",
             "WHIRLPOOL"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 1.01
         },
         {
           "themeId": "consumer-durables",
@@ -8340,7 +8340,7 @@
             "ORIENTELEC",
             "VGUARD"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -2.23
         },
         {
           "themeId": "commercial-vehicles",
@@ -8359,7 +8359,7 @@
             "OLECTRA",
             "TMCV"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 2.33
         },
         {
           "themeId": "passenger-cars-ev",
@@ -8377,7 +8377,7 @@
             "MARUTI",
             "TATAMOTORS"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": 0.95
         },
         {
           "themeId": "logistics-ports",
@@ -8398,7 +8398,7 @@
             "TCIEXP",
             "VRLLOG"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.77
         },
         {
           "themeId": "amc-mutual-funds",
@@ -8416,7 +8416,7 @@
             "SBIFUNDS",
             "UTIAMC"
           ],
-          "forwardExcess5": null
+          "forwardExcess5": -1.34
         }
       ]
     },
@@ -10875,6 +10875,826 @@
             "NAM-INDIA",
             "SBIFUNDS",
             "UTIAMC"
+          ],
+          "forwardExcess5": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "firstRecordedAt": "2026-12-08T06:55:07.467Z",
+      "sourceSnapshotAt": "2026-12-08T06:55:06.695Z",
+      "themes": [
+        {
+          "themeId": "it-largecap",
+          "themeName": "IT Services - Tier-1 Large Caps",
+          "phase": "Broad leader",
+          "rs5": 4.14,
+          "rs21": 0.67,
+          "acceleration": 5.22,
+          "breadth5": 100,
+          "coveragePct": 100,
+          "members": [
+            "HCLTECH",
+            "INFY",
+            "LTIM",
+            "TCS",
+            "TECHM",
+            "WIPRO"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "commercial-vehicles",
+          "themeName": "Commercial Vehicles, Trucks & Buses",
+          "phase": "Early turn",
+          "rs5": 2.33,
+          "rs21": -2.41,
+          "acceleration": 3.97,
+          "breadth5": 83.33,
+          "coveragePct": 100,
+          "members": [
+            "ASHOKLEY",
+            "EICHERMOT",
+            "FORCEMOT",
+            "JBMA",
+            "OLECTRA",
+            "TMCV"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "mining-coal",
+          "themeName": "Mining, Iron Ore & Coal",
+          "phase": "Still lagging",
+          "rs5": 0.85,
+          "rs21": -9,
+          "acceleration": 3.96,
+          "breadth5": 33.33,
+          "coveragePct": 100,
+          "members": [
+            "COALINDIA",
+            "KIOCL",
+            "LLOYDSME",
+            "MOIL",
+            "NMDC",
+            "SANDUMA"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "sugar-biofuels",
+          "themeName": "Sugar, Biofuels & Ethanol",
+          "phase": "Broad leader",
+          "rs5": 3.47,
+          "rs21": 3.23,
+          "acceleration": 3.59,
+          "breadth5": 71.43,
+          "coveragePct": 100,
+          "members": [
+            "BALRAMCHIN",
+            "DALMIASUG",
+            "DWARKESH",
+            "EIDPARRY",
+            "PRAJIND",
+            "RENUKA",
+            "TRIVENI"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "gold-loan",
+          "themeName": "Gold Loan & Specialized NBFCs",
+          "phase": "Still lagging",
+          "rs5": -0.6,
+          "rs21": -12.7,
+          "acceleration": 3.23,
+          "breadth5": 40,
+          "coveragePct": 100,
+          "members": [
+            "CHOLAFIN",
+            "IIFL",
+            "MANAPPURAM",
+            "MUTHOOTCAP",
+            "MUTHOOTFIN"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "chemicals-speciality",
+          "themeName": "Speciality Chemicals & Fluorochemicals",
+          "phase": "Broad leader",
+          "rs5": 3.67,
+          "rs21": 6.07,
+          "acceleration": 3.1,
+          "breadth5": 88.89,
+          "coveragePct": 100,
+          "members": [
+            "AARTIIND",
+            "ATUL",
+            "CLEAN",
+            "DEEPAKNTR",
+            "FINEORG",
+            "NAVINFLUOR",
+            "SRF",
+            "TATACHEM",
+            "VINATIORGA"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "retail-qsr",
+          "themeName": "Retail - QSR & Restaurant Chains",
+          "phase": "Still lagging",
+          "rs5": 0.65,
+          "rs21": -7.23,
+          "acceleration": 3.08,
+          "breadth5": 40,
+          "coveragePct": 100,
+          "members": [
+            "DEVYANI",
+            "JUBLFOOD",
+            "RBA",
+            "SAPPHIRE",
+            "WESTLIFE"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "data-centers-ai-cloud",
+          "themeName": "Data Centers, AI Compute & Cloud Infra",
+          "phase": "Still lagging",
+          "rs5": 1.81,
+          "rs21": -1.24,
+          "acceleration": 2.85,
+          "breadth5": 60,
+          "coveragePct": 100,
+          "members": [
+            "ANANTRAJ",
+            "BBOX",
+            "E2E",
+            "ESDS",
+            "NETWEB"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "non-ferrous-metals",
+          "themeName": "Non-Ferrous Metals (Aluminium, Zinc, Copper)",
+          "phase": "Still lagging",
+          "rs5": -0.13,
+          "rs21": -8.66,
+          "acceleration": 2.54,
+          "breadth5": 66.67,
+          "coveragePct": 100,
+          "members": [
+            "GRAVITA",
+            "HINDALCO",
+            "HINDCOPPER",
+            "HINDZINC",
+            "NATIONALUM",
+            "VEDL"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "cables-wires",
+          "themeName": "Cables, Wires & Piping Infrastructure",
+          "phase": "Still lagging",
+          "rs5": -1.12,
+          "rs21": -10.5,
+          "acceleration": 1.84,
+          "breadth5": 37.5,
+          "coveragePct": 100,
+          "members": [
+            "ASTRAL",
+            "FINCABLES",
+            "FINPIPE",
+            "KEI",
+            "POLYCAB",
+            "PRINCEPIPE",
+            "RRKABEL",
+            "SUPREMEIND"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "water-recycling-circular",
+          "themeName": "Water Treatment, Waste & Circular Economy",
+          "phase": "Still lagging",
+          "rs5": -0.45,
+          "rs21": -7.3,
+          "acceleration": 1.71,
+          "breadth5": 33.33,
+          "coveragePct": 100,
+          "members": [
+            "AWHCL",
+            "EMSLIMITED",
+            "GANECOS",
+            "GRAVITA",
+            "IONEXCHANG",
+            "WABAG"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "ac-cooling-hvac",
+          "themeName": "Air Conditioning, Cooling & HVAC Systems",
+          "phase": "Early turn",
+          "rs5": 1.01,
+          "rs21": -0.4,
+          "acceleration": 1.48,
+          "breadth5": 85.71,
+          "coveragePct": 100,
+          "members": [
+            "AMBER",
+            "BLUESTARCO",
+            "EPACK",
+            "PGEL",
+            "SYMPHONY",
+            "VOLTAS",
+            "WHIRLPOOL"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "agro-chemicals",
+          "themeName": "Agro Chemicals & Crop Protection",
+          "phase": "Still lagging",
+          "rs5": -0.08,
+          "rs21": -4.92,
+          "acceleration": 1.44,
+          "breadth5": 28.57,
+          "coveragePct": 100,
+          "members": [
+            "BAYERCROP",
+            "BHARATRAS",
+            "DHANUKA",
+            "RALLIS",
+            "SHARDACROP",
+            "SUMICHEM",
+            "UPL"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "diagnostics",
+          "themeName": "Diagnostics, Pathlabs & Imaging Chains",
+          "phase": "Broad leader",
+          "rs5": 1.89,
+          "rs21": 3.59,
+          "acceleration": 1.42,
+          "breadth5": 80,
+          "coveragePct": 100,
+          "members": [
+            "KRSNAA",
+            "LALPATHLAB",
+            "METROPOLIS",
+            "THYROCARE",
+            "VIJAYA"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "solar-renewable",
+          "themeName": "Solar, Wind & Renewable Energy Equipment",
+          "phase": "Still lagging",
+          "rs5": -1.58,
+          "rs21": -10.69,
+          "acceleration": 1.39,
+          "breadth5": 50,
+          "coveragePct": 100,
+          "members": [
+            "BORORENEW",
+            "INOXWIND",
+            "PREMIERENE",
+            "SUZLON",
+            "SWSOLAR",
+            "WAAREEENER"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "passenger-cars-ev",
+          "themeName": "Passenger Vehicles & SUV Leaders",
+          "phase": "Losing steam",
+          "rs5": 0.95,
+          "rs21": 0.9,
+          "acceleration": 1.2,
+          "breadth5": 40,
+          "coveragePct": 100,
+          "members": [
+            "FORCE",
+            "HYUNDAI",
+            "M&M",
+            "MARUTI",
+            "TATAMOTORS"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "heavy-engineering",
+          "themeName": "Heavy Engineering, Industrial Capital Goods & Automation",
+          "phase": "Still lagging",
+          "rs5": 0.31,
+          "rs21": -2.28,
+          "acceleration": 1.15,
+          "breadth5": 55.56,
+          "coveragePct": 100,
+          "members": [
+            "ABB",
+            "AIAENG",
+            "BHEL",
+            "CUMMINSIND",
+            "ELECON",
+            "LT",
+            "PRAJIND",
+            "SIEMENS",
+            "THERMAX"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "auto-components",
+          "themeName": "Auto Components, Forgings & Ancillaries",
+          "phase": "Losing steam",
+          "rs5": 0.89,
+          "rs21": 1.2,
+          "acceleration": 0.85,
+          "breadth5": 50,
+          "coveragePct": 100,
+          "members": [
+            "BOSCHLTD",
+            "CRAFTSMAN",
+            "ENDURANCE",
+            "GABRIEL",
+            "MOTHERSON",
+            "SANSERA",
+            "SCHAEFFLER",
+            "SONACOMS",
+            "SUPRAJIT",
+            "UNOMINDA"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "jewellery-luxury-watches",
+          "themeName": "Jewellery, Gold Retail & Luxury Watches",
+          "phase": "Still lagging",
+          "rs5": -0.66,
+          "rs21": -4.76,
+          "acceleration": 0.73,
+          "breadth5": 42.86,
+          "coveragePct": 100,
+          "members": [
+            "ETHOSLTD",
+            "KALYANKJIL",
+            "PNGJL",
+            "SENCO",
+            "SKYGOLD",
+            "THANGAMAYL",
+            "TITAN"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "pharma-api-cdmo",
+          "themeName": "Pharma API, CRAMS & CDMO",
+          "phase": "Broad leader",
+          "rs5": 1.41,
+          "rs21": 4.64,
+          "acceleration": 0.62,
+          "breadth5": 66.67,
+          "coveragePct": 100,
+          "members": [
+            "BLUEJET",
+            "DIVISLAB",
+            "LAURUSLABS",
+            "NEULANDLAB",
+            "SUVENPHAR",
+            "SYNGENE"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "shipping-dredging",
+          "themeName": "Shipping, Offshore Vessels & Dredging",
+          "phase": "Still lagging",
+          "rs5": -1.23,
+          "rs21": -6.28,
+          "acceleration": 0.42,
+          "breadth5": 40,
+          "coveragePct": 100,
+          "members": [
+            "DREDGECORP",
+            "ESSARSHPNG",
+            "GE-SHIPPING",
+            "SCI",
+            "SEAMECLTD"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "retail-apparel",
+          "themeName": "Retail - Apparel, Department & Fashion",
+          "phase": "Still lagging",
+          "rs5": -1.6,
+          "rs21": -7.99,
+          "acceleration": 0.42,
+          "breadth5": 16.67,
+          "coveragePct": 100,
+          "members": [
+            "ABFRL",
+            "ARVIND",
+            "KKCL",
+            "MANYAVAR",
+            "PAGEIND",
+            "TRENT"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "amc-mutual-funds",
+          "themeName": "Asset Management Companies (AMCs)",
+          "phase": "Still lagging",
+          "rs5": -1.34,
+          "rs21": -6.21,
+          "acceleration": 0.17,
+          "breadth5": 20,
+          "coveragePct": 100,
+          "members": [
+            "ABSLAMC",
+            "HDFCAMC",
+            "NAM-INDIA",
+            "SBIFUNDS",
+            "UTIAMC"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "dairy-value-added-food",
+          "themeName": "Dairy & Value-Added Milk Products",
+          "phase": "Broad leader",
+          "rs5": 0.87,
+          "rs21": 3.24,
+          "acceleration": 0.11,
+          "breadth5": 80,
+          "coveragePct": 100,
+          "members": [
+            "DODLA",
+            "HATSUN",
+            "HERITGFOOD",
+            "MILKYMIST",
+            "PARAGMILK"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "hospitals",
+          "themeName": "Hospitals & Multi-Specialty Healthcare Chains",
+          "phase": "Losing steam",
+          "rs5": 0.92,
+          "rs21": 4.29,
+          "acceleration": -0.06,
+          "breadth5": 58.33,
+          "coveragePct": 100,
+          "members": [
+            "APOLLOHOSP",
+            "ARTEMISMED",
+            "ASTERDM",
+            "FORTIS",
+            "GPTHEALTH",
+            "HCG",
+            "INDRAMEDCO",
+            "JLHL",
+            "KIMS",
+            "KMCSHIL",
+            "KOVAI",
+            "MANIPALHOS"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "insurance-life-general",
+          "themeName": "Insurance - Life, General & Health",
+          "phase": "Still lagging",
+          "rs5": -0.55,
+          "rs21": -1.76,
+          "acceleration": -0.14,
+          "breadth5": 14.29,
+          "coveragePct": 88,
+          "members": [
+            "GODIGIT",
+            "HDFCLIFE",
+            "ICICIGI",
+            "LICI",
+            "NIVABUPA",
+            "SBILIFE",
+            "STARHEALTH"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "logistics-ports",
+          "themeName": "Logistics, Ports & Multimodal Supply Chain",
+          "phase": "Still lagging",
+          "rs5": -1.77,
+          "rs21": -6.5,
+          "acceleration": -0.23,
+          "breadth5": 37.5,
+          "coveragePct": 100,
+          "members": [
+            "ADANIPORTS",
+            "BLUEDART",
+            "CONCOR",
+            "DELHIVERY",
+            "GPPL",
+            "JSWINFRA",
+            "TCIEXP",
+            "VRLLOG"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "tyres-rubber-carbon",
+          "themeName": "Tyres, Rubber & Carbon Black",
+          "phase": "Still lagging",
+          "rs5": -1.06,
+          "rs21": -3.78,
+          "acceleration": -0.25,
+          "breadth5": 33.33,
+          "coveragePct": 100,
+          "members": [
+            "APOLLOTYRE",
+            "BALKRISIND",
+            "CEATLTD",
+            "JKTYRE",
+            "MRF",
+            "PCBL"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "fintech-payments-insurtech",
+          "themeName": "Fintech, Digital Payments & Insurtech",
+          "phase": "Still lagging",
+          "rs5": -0.79,
+          "rs21": -2.08,
+          "acceleration": -0.31,
+          "breadth5": 50,
+          "coveragePct": 100,
+          "members": [
+            "FINOPB",
+            "MOBIKWIK",
+            "MONEYVIEW",
+            "PAYTM",
+            "PINELABS",
+            "POLICYBZR"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "quick-commerce-consumer-tech",
+          "themeName": "Quick Commerce, Food Delivery & Consumer Tech",
+          "phase": "Broad leader",
+          "rs5": 0.3,
+          "rs21": 3.34,
+          "acceleration": -0.53,
+          "breadth5": 80,
+          "coveragePct": 100,
+          "members": [
+            "ETERNAL",
+            "MEESHO",
+            "NYKAA",
+            "SWIGGY",
+            "URBANCO"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "alcoholic-beverages-breweries",
+          "themeName": "Alcoholic Beverages, Spirits & Breweries",
+          "phase": "Losing steam",
+          "rs5": 0.43,
+          "rs21": 4.57,
+          "acceleration": -0.73,
+          "breadth5": 71.43,
+          "coveragePct": 100,
+          "members": [
+            "ABDL",
+            "GLOBUSSPR",
+            "RADICO",
+            "SULA",
+            "TI",
+            "UBL",
+            "UNITDSPR"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "packaging-materials",
+          "themeName": "Packaging - Flexible, Paper, Plastic & Glass",
+          "phase": "Still lagging",
+          "rs5": -1.56,
+          "rs21": -4.11,
+          "acceleration": -0.76,
+          "breadth5": 28.57,
+          "coveragePct": 100,
+          "members": [
+            "AGI",
+            "EPL",
+            "HUHTAMAKI",
+            "MOLDTKPAC",
+            "POLYPLEX",
+            "TCPLPACK",
+            "UFLEX"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "fertilisers",
+          "themeName": "Fertilisers & Soil Nutrients",
+          "phase": "Still lagging",
+          "rs5": -1.21,
+          "rs21": -1.98,
+          "acceleration": -0.85,
+          "breadth5": 37.5,
+          "coveragePct": 100,
+          "members": [
+            "CHAMBLFERT",
+            "COROMANDEL",
+            "DEEPAKFERT",
+            "FACT",
+            "GNFC",
+            "GSFC",
+            "PARADEEP",
+            "RCF"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "ceramics-sanitaryware",
+          "themeName": "Ceramics, Sanitaryware, Woodpanel & Tiles",
+          "phase": "Still lagging",
+          "rs5": -2,
+          "rs21": -4.01,
+          "acceleration": -1.38,
+          "breadth5": 16.67,
+          "coveragePct": 100,
+          "members": [
+            "CENTURYPLY",
+            "CERA",
+            "GREENPANEL",
+            "GREENPLY",
+            "KAJARIACER",
+            "SOMANYCERA"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "brokers-depositories",
+          "themeName": "Stock Brokers, Exchanges & Depositories",
+          "phase": "Losing steam",
+          "rs5": -0.4,
+          "rs21": 3.25,
+          "acceleration": -1.45,
+          "breadth5": 44.44,
+          "coveragePct": 100,
+          "members": [
+            "5PAISA",
+            "ANGELONE",
+            "BSE",
+            "CDSL",
+            "GEOJITFSL",
+            "GROWW",
+            "IIFLCAPS",
+            "MCX",
+            "MOTILALOFS"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "fmcg-personal-care",
+          "themeName": "FMCG - Personal Care, Home & Hygiene",
+          "phase": "Losing steam",
+          "rs5": -0.65,
+          "rs21": 2.37,
+          "acceleration": -1.57,
+          "breadth5": 25,
+          "coveragePct": 100,
+          "members": [
+            "COLPAL",
+            "DABUR",
+            "EMAMILTD",
+            "GODREJCP",
+            "HINDUNILVR",
+            "ITC",
+            "JYOTHYLAB",
+            "MARICO"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "consumer-durables",
+          "themeName": "Consumer Durables, Appliances & FMEG",
+          "phase": "Still lagging",
+          "rs5": -2.23,
+          "rs21": -4.09,
+          "acceleration": -1.69,
+          "breadth5": 33.33,
+          "coveragePct": 100,
+          "members": [
+            "BAJAJELEC",
+            "CROMPTON",
+            "HAVELLS",
+            "IFBIND",
+            "ORIENTELEC",
+            "VGUARD"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "psu-banks",
+          "themeName": "PSU Banking Index",
+          "phase": "Broad leader",
+          "rs5": 0.75,
+          "rs21": 9.66,
+          "acceleration": -1.81,
+          "breadth5": 62.5,
+          "coveragePct": 100,
+          "members": [
+            "BANKBARODA",
+            "BANKINDIA",
+            "CANBK",
+            "INDIANB",
+            "MAHABANK",
+            "PNB",
+            "SBIN",
+            "UNIONBANK"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "private-banks",
+          "themeName": "Private Sector Banking",
+          "phase": "Losing steam",
+          "rs5": -0.99,
+          "rs21": 2.9,
+          "acceleration": -2.14,
+          "breadth5": 44.44,
+          "coveragePct": 100,
+          "members": [
+            "AXISBANK",
+            "FEDERALBNK",
+            "HDFCBANK",
+            "ICICIBANK",
+            "IDFCFIRSTB",
+            "INDUSINDBK",
+            "KARURVYSYA",
+            "KOTAKBANK",
+            "RBLBANK"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "railways",
+          "themeName": "Railways, Rolling Stock & Signaling Infra",
+          "phase": "Losing steam",
+          "rs5": -1.99,
+          "rs21": 1.06,
+          "acceleration": -2.83,
+          "breadth5": 12.5,
+          "coveragePct": 100,
+          "members": [
+            "BEML",
+            "IRCON",
+            "JUPITERWAG",
+            "RAILTEL",
+            "RITES",
+            "RVNL",
+            "TEXRAIL",
+            "TITAGARH"
+          ],
+          "forwardExcess5": null
+        },
+        {
+          "themeId": "cement-products",
+          "themeName": "Cement & Clinker Manufacturers",
+          "phase": "Still lagging",
+          "rs5": -3.88,
+          "rs21": -6.6,
+          "acceleration": -3.07,
+          "breadth5": 0,
+          "coveragePct": 100,
+          "members": [
+            "AMBUJACEM",
+            "BIRLACORPN",
+            "DALBHARAT",
+            "JKCEMENT",
+            "NUVOCO",
+            "RAMCOCEM",
+            "SHREECEM",
+            "ULTRACEMCO"
           ],
           "forwardExcess5": null
         }
